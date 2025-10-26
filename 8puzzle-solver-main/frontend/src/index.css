@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  /* Custom scrollbar for solution timeline */
+  .solution-timeline::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .solution-timeline::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 3px;
+  }
+  
+  .solution-timeline::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+  }
+  
+  .solution-timeline::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
